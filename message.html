@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Special Message</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="typeText"></div>
+<div class="hearts"></div>
+
+<div class="layout">
+
+    <!-- BIG LEFT BOX -->
+    <div class="left-box">
+        
+        Hello! Asalam again because why not <br><br>
+
+        ChatGPT say try ki ky wo kuch write krdy lakin wo bhi meri terah ha<br>
+        Tu ab ma kud kr raha hu<br><br>
+
+        Urdu fail hu is liyay zada nhi karo ga or wassy bhi abhi 2am bajy rahy ha<br>
+        So jao<br><br>
+
+        Happy Birthday from me and qasim<br><br>
+
+        Chocolate bhejna chata tha Mamu ky hath lakin wo karab ho jati 🐟<br>
+        and dont ask why the fish emoji is randomly there, its because its cute<br><br>
+
+        Osky ilwa enjoy karo akyly akyly 😥<br>
+        Zada mazay akyla na krna ma yaha bore ho raha hu<br><br>
+
+        Mery liyay bhi layty ana 😅 ma mana nhi kr rha 
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="right-side">
+
+        <div class="right-box">
+
+        Apka status dekha phir yaad aya ki aj apki birthday ha warna ma so gya tha
+        </div>
+
+        <div class="right-box">
+
+        Ap ky liyay wapis utha hu is ky passy luga<br>
+
+        Is say zada ma kuch nhi likh saktha<br>
+        Meehehehehe<br>
+
+        Happy Birth Day 💐    
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+function createHeart(){
+
+    const heart = document.createElement("span");
+    heart.innerHTML = ["💗","💖","💞","💕"][Math.floor(Math.random()*4)];
+
+    heart.style.left = Math.random()*100 + "vw";
+    heart.style.fontSize = (16 + Math.random()*20) + "px";
+    heart.style.animationDuration = (5 + Math.random()*5) + "s";
+
+    document.querySelector(".hearts").appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },10000);
+}
+
+setInterval(createHeart,2000);
+
+/* CURSOR TRAIL */
+
+document.addEventListener("mousemove", function(e){
+
+const trail = document.createElement("div");
+trail.className = "cursor-trail";
+
+trail.style.left = e.clientX + "px";
+trail.style.top = e.clientY + "px";
+
+document.body.appendChild(trail);
+
+setTimeout(()=>{
+trail.remove();
+},600);
+
+});
+
+</script>
+
+
